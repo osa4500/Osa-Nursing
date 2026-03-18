@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>إدارة الأدوية - الممرض الذكي</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;family=Noto+Sans+Arabic:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#005cb2",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#0f1923",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "Noto Sans Arabic", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Noto Sans Arabic', 'Lexend', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Top Navigation Bar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-6 lg:px-40 py-3 sticky top-0 z-50">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-8 flex items-center justify-center bg-primary rounded-lg text-white">
+<span class="material-symbols-outlined">medical_services</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em]">إدارة الأدوية</h2>
+</div>
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal" href="index.html">الرئيسية</a>
+<a class="text-primary text-sm font-bold border-b-2 border-primary leading-normal" href="medications.html">الأدوية</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal" href="vital-signs.html">الحسابات</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end gap-4 md:gap-8">
+<label class="hidden sm:flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-slate-400 flex border-none bg-slate-100 dark:bg-slate-800 items-center justify-center pr-4 rounded-r-lg" data-icon="MagnifyingGlass">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-l-lg text-slate-900 dark:text-slate-100 focus:outline-0 focus:ring-0 border-none bg-slate-100 dark:bg-slate-800 placeholder:text-slate-400 px-4 text-base font-normal leading-normal text-right" placeholder="ابحث عن دواء..." value=""/>
+</div>
+</label>
+<div class="flex gap-2">
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1 flex flex-col md:flex-row px-4 lg:px-40 py-8 gap-8">
+<!-- Sidebar Navigation -->
+<aside class="w-full md:w-64 flex flex-col gap-2 shrink-0">
+<div class="bg-white dark:bg-slate-900 rounded-xl p-4 shadow-sm">
+<div class="mb-4">
+<h1 class="text-primary text-lg font-bold">الممرض الذكي</h1>
+<p class="text-slate-500 dark:text-slate-400 text-xs">دليلك المهني اليومي لإعطاء الدواء</p>
+</div>
+<nav class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/10 text-primary font-medium" href="#safety-rules">
+<span class="material-symbols-outlined text-[20px]">verified_user</span>
+<span class="text-sm">قواعد السلامة</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="#ten-rights">
+<span class="material-symbols-outlined text-[20px]">format_list_numbered_rtl</span>
+<span class="text-sm">القواعد الـ 10</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="#admin-routes">
+<span class="material-symbols-outlined text-[20px]">vaccines</span>
+<span class="text-sm">طرق الإعطاء</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="#dosage-calc">
+<span class="material-symbols-outlined text-[20px]">calculate</span>
+<span class="text-sm">حساب الجرعات</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="#common-errors">
+<span class="material-symbols-outlined text-[20px]">warning</span>
+<span class="text-sm">أخطاء شائعة</span>
+</a>
+</nav>
+</div>
+</aside>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col gap-8">
+<!-- Hero Banner -->
+<section class="relative overflow-hidden rounded-xl bg-primary h-48 flex items-center p-8 group">
+<div class="relative z-10 text-white max-w-lg">
+<h2 class="text-3xl font-bold mb-2">دليل إعطاء الدواء الآمن</h2>
+<p class="text-primary/10 text-white/80">الالتزام بالمعايير العالمية يضمن سلامة المريض ويحميك مهنياً.</p>
+</div>
+<div class="absolute -right-10 -bottom-10 opacity-20 transform group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[200px]">pill</span>
+</div>
+</section>
+<!-- 10 Rights Grid -->
+<section class="bg-white dark:bg-slate-900 rounded-xl p-6 shadow-sm border border-slate-100 dark:border-slate-800" id="ten-rights">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary font-bold">check_circle</span>
+<h3 class="text-xl font-bold text-slate-900 dark:text-slate-100">القواعد الـ 10 لإعطاء الدواء (Rights)</h3>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+<div class="p-4 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-2">person</span>
+<span class="text-sm font-bold">المريض الصحيح</span>
+</div>
+<div class="p-4 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-2">medication</span>
+<span class="text-sm font-bold">الدواء الصحيح</span>
+</div>
+<div class="p-4 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-2">monitor_weight</span>
+<span class="text-sm font-bold">الجرعة الصحيحة</span>
+</div>
+<div class="p-4 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-2">route</span>
+<span class="text-sm font-bold">الطريق الصحيح</span>
+</div>
+<div class="p-4 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-2">schedule</span>
+<span class="text-sm font-bold">الوقت الصحيح</span>
+</div>
+<div class="p-4 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-2">description</span>
+<span class="text-sm font-bold">التوثيق الصحيح</span>
+</div>
+<div class="p-4 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-2">help</span>
+<span class="text-sm font-bold">السبب الصحيح</span>
+</div>
+<div class="p-4 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-2">info</span>
+<span class="text-sm font-bold">التعليم الصحيح</span>
+</div>
+<div class="p-4 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-2">cancel</span>
+<span class="text-sm font-bold">حق الرفض</span>
+</div>
+<div class="p-4 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-2">analytics</span>
+<span class="text-sm font-bold">التقييم الصحيح</span>
+</div>
+</div>
+</section>
+<!-- Routes & Methods -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-6" id="admin-routes">
+<div class="bg-white dark:bg-slate-900 rounded-xl p-6 shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-primary">lan</span>
+<h3 class="text-lg font-bold">طرق إعطاء الدواء الرئيسية</h3>
+</div>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800">
+<span class="material-symbols-outlined text-slate-400">tablet</span>
+<div>
+<p class="font-bold text-sm">عن طريق الفم (Oral)</p>
+<p class="text-xs text-slate-500">الأكثر شيوعاً، تتطلب وعي المريض وقدرته على البلع.</p>
+</div>
+</li>
+<li class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800">
+<span class="material-symbols-outlined text-slate-400">colorize</span>
+<div>
+<p class="font-bold text-sm">الحقن العضلي (IM)</p>
+<p class="text-xs text-slate-500">زاوية 90 درجة، تستخدم للعضلات الكبيرة.</p>
+</div>
+</li>
+<li class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800">
+<span class="material-symbols-outlined text-slate-400">rebase_edit</span>
+<div>
+<p class="font-bold text-sm">الحقن الوريدي (IV)</p>
+<p class="text-xs text-slate-500">تأثير سريع ومباشر في الدورة الدموية.</p>
+</div>
+</li>
+<li class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800">
+<span class="material-symbols-outlined text-slate-400">dermatology</span>
+<div>
+<p class="font-bold text-sm">تحت الجلد (SC)</p>
+<p class="text-xs text-slate-500">مثل الأنسولين، زاوية 45 أو 90 حسب سماكة الجلد.</p>
+</div>
+</li>
+</ul>
+</div>
+<!-- Dosage Calculation -->
+<div class="bg-white dark:bg-slate-900 rounded-xl p-6 shadow-sm border border-slate-100 dark:border-slate-800 flex flex-col" id="dosage-calc">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-primary">function</span>
+<h3 class="text-lg font-bold">معادلة حساب الجرعات البسيطة</h3>
+</div>
+<div class="flex-1 flex flex-col justify-center">
+<div class="bg-primary/5 dark:bg-primary/10 p-6 rounded-xl border border-primary/20 text-center mb-4">
+<p class="text-slate-500 dark:text-slate-400 text-sm mb-4">قاعدة (الكمية المطلوبة ÷ المتوفر) × حجم السائل</p>
+<div class="flex items-center justify-center gap-4 text-xl font-bold text-primary">
+<span class="border-b-2 border-primary pb-1">الجرعة المطلوبة</span>
+<span>×</span>
+<span>الحجم</span>
+<span>=</span>
+<span class="bg-primary text-white px-3 py-1 rounded">الناتج</span>
+</div>
+<div class="mt-1 text-slate-400 border-t border-slate-200 dark:border-slate-700 pt-1 w-32 mx-auto">
+                                    الجرعة المتوفرة
+                                </div>
+</div>
+<div class="text-xs space-y-2 text-slate-600 dark:text-slate-400">
+<p class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span> تأكد دائماً من توحيد الوحدات (مغ مقابل غم).</p>
+<p class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span> راجع الحسابات مع زميل آخر في الأدوية عالية الخطورة.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Safety & Errors -->
+<section class="bg-white dark:bg-slate-900 rounded-xl p-6 shadow-sm border border-slate-100 dark:border-slate-800" id="common-errors">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-red-500 font-bold">report_problem</span>
+<h3 class="text-xl font-bold text-slate-900 dark:text-slate-100">أخطاء شائعة وكيفية تجنبها</h3>
+</div>
+<div class="space-y-4">
+<div class="flex flex-col md:flex-row gap-4 p-4 rounded-lg bg-red-50 dark:bg-red-900/10 border border-red-100 dark:border-red-900/30">
+<div class="flex-1">
+<h4 class="font-bold text-red-700 dark:text-red-400 flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-sm">close</span>
+                                    الخطأ: الأدوية المتشابهة (LASA)
+                                </h4>
+<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">الخلط بين أدوية تتشابه في الشكل أو الاسم (Look-Alike Sound-Alike).</p>
+</div>
+<div class="flex-1 md:border-r md:pr-4 border-red-200 dark:border-red-800">
+<h4 class="font-bold text-green-700 dark:text-green-400 flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-sm">done</span>
+                                    الحل: القراءة الثلاثية
+                                </h4>
+<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">قراءة الملصق عند السحب، عند التحضير، وقبل الإعطاء مباشرة.</p>
+</div>
+</div>
+<div class="flex flex-col md:flex-row gap-4 p-4 rounded-lg bg-orange-50 dark:bg-orange-900/10 border border-orange-100 dark:border-orange-900/30">
+<div class="flex-1">
+<h4 class="font-bold text-orange-700 dark:text-orange-400 flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-sm">close</span>
+                                    الخطأ: التوثيق المتأخر
+                                </h4>
+<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">نسيان التوثيق مما يؤدي لإعطاء جرعة مكررة من قبل ممرض آخر.</p>
+</div>
+<div class="flex-1 md:border-r md:pr-4 border-orange-200 dark:border-orange-800">
+<h4 class="font-bold text-green-700 dark:text-green-400 flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-sm">done</span>
+                                    الحل: التوثيق الفوري
+                                </h4>
+<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">وثق الدواء في السجل الطبي فور إعطائه مباشرة دون تأخير.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick Tips Footer -->
+<div class="flex flex-col sm:flex-row gap-4 items-center justify-between p-4 bg-slate-100 dark:bg-slate-800 rounded-lg">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">lightbulb</span>
+<p class="text-sm font-medium">نصيحة سريعة: إذا شككت في الجرعة، لا تعطيها أبداً حتى تتأكد من الطبيب.</p>
+</div>
+<button class="bg-primary text-white px-6 py-2 rounded-lg font-bold hover:bg-primary/90 transition-all text-sm">تحميل الدليل بصيغة PDF</button>
+</div>
+</div>
+</main>
+<!-- Mobile Bottom Nav -->
+<footer class="w-full py-6 px-4 lg:px-40 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-center mb-16 md:mb-0">
+<p class="text-xs text-slate-500 dark:text-slate-400 font-medium">
+        حقوق النشر © 2024 - منشئ الموقع: أسامة عبد الله الرفاعي - طالب في كلية الأفق للعلوم والتكنولوجيا - المستوى الرابع
+    </p>
+</footer><footer class="md:hidden fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-6 py-2 flex justify-between items-center z-50">
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined">medication</span>
+<span class="text-[10px]">الأدوية</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-500">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px]">الرئيسية</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-500">
+<span class="material-symbols-outlined">search</span>
+<span class="text-[10px]">بحث</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-500">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-[10px]">إعدادات</span>
+</button>
+</footer>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#005cb2",
+              "background-light": "#f5f7f8",
+              "background-dark": "#0f1923",
+            },
+            fontFamily: {
+              "display": ["Lexend", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<title>أساسيات ومبادئ التمريض</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 transition-colors duration-300">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Top Navigation Bar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-6 md:px-20 py-4 sticky top-0 z-50">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-8 flex items-center justify-center bg-primary/10 rounded-lg">
+<span class="material-symbols-outlined text-primary">medical_services</span>
+</div>
+<h2 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">بوابة التمريض</h2>
+</div>
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-primary text-sm font-semibold leading-normal border-b-2 border-primary" href="index.html">الرئيسية</a>
+<a class="text-slate-600 dark:text-slate-400 text-sm font-medium leading-normal hover:text-primary transition-colors" href="nursing-basics.html">المناهج</a>
+<a class="text-slate-600 dark:text-slate-400 text-sm font-medium leading-normal hover:text-primary transition-colors" href="nursing-procedures.html">المصادر</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end gap-4">
+<label class="hidden sm:flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full overflow-hidden">
+<div class="text-slate-500 bg-slate-100 dark:bg-slate-800 flex items-center justify-center px-3">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 border-none bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-slate-100 focus:ring-0 h-full placeholder:text-slate-500 text-sm" placeholder="بحث عن درس..." value=""/>
+</div>
+</label>
+<div class="flex gap-2">
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-slate-100 hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-slate-100 hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1 flex flex-col md:flex-row max-w-[1440px] mx-auto w-full">
+<!-- Sidebar Navigation -->
+<aside class="w-full md:w-64 flex-shrink-0 p-6 border-l border-slate-200 dark:border-slate-800 hidden md:block">
+<div class="flex flex-col gap-6">
+<div class="flex flex-col">
+<h3 class="text-primary text-xs font-bold uppercase tracking-widest mb-4">القائمة التعليمية</h3>
+<div class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all" href="index.html">
+<span class="material-symbols-outlined text-[20px]">home</span>
+<span class="text-sm font-medium">الرئيسية</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-primary text-white shadow-md shadow-primary/20" href="nursing-basics.html">
+<span class="material-symbols-outlined text-[20px]">book</span>
+<span class="text-sm font-medium">أساسيات التمريض</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all" href="quiz.html">
+<span class="material-symbols-outlined text-[20px]">quiz</span>
+<span class="text-sm font-medium">الاختبارات</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all" href="contact.html">
+<span class="material-symbols-outlined text-[20px]">group</span>
+<span class="text-sm font-medium">مجتمع الممرضين</span>
+</a>
+</div>
+</div>
+</div>
+</aside>
+<!-- Content Area -->
+<div class="flex-1 p-6 md:p-10">
+<div class="max-w-4xl mx-auto">
+<!-- Hero Section -->
+<div class="relative rounded-xl overflow-hidden mb-10 shadow-xl group">
+<div class="absolute inset-0 bg-gradient-to-l from-primary/90 to-transparent z-10"></div>
+<div class="h-[280px] w-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Modern hospital room with medical equipment and soft lighting" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAutmW_qfrFsWMvV6aiN4VPPlSt1Gb1FJM27DGDAgGBenEKfGyXXdgBSKvSNzlaDkmr575Ol5e9na9W9c-SCoTcGzusbdLpBtyoLiC6bTw8yHagrn0fRkcldUNlMwAKtaTFASftDF7yrclAUOeCQBGEahTlWzPj1LAHEmyO8VazBuXzx7USHBY5Z4wNJ03VVbU41NSnieemez11atfiIVviTm_QaJJXB1XwszGjveiyqwgxQDMcCJlSHhY2sNyPfCNtv6DYYT6OEzwe');"></div>
+<div class="absolute bottom-0 right-0 p-8 z-20">
+<nav class="flex gap-2 mb-3 text-white/80 text-xs">
+<span>المناهج</span> / <span>المستوى الأول</span>
+</nav>
+<h1 class="text-white text-3xl md:text-4xl font-bold leading-tight">أساسيات ومبادئ التمريض</h1>
+<p class="text-white/90 mt-2 text-lg max-w-lg">دليلك الشامل لبداية رحلتك في عالم الرعاية الصحية والمهنة الإنسانية الأسمى.</p>
+</div>
+</div>
+<!-- Definition Card -->
+<section class="mb-12 bg-white dark:bg-slate-900 p-8 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-primary text-3xl">info</span>
+<h2 class="text-2xl font-bold text-slate-900 dark:text-white">تعريف التمريض</h2>
+</div>
+<p class="text-lg text-slate-700 dark:text-slate-300 leading-relaxed text-justify">
+                            التمريض هو <span class="font-bold text-primary">مزيج فريد بين العلم والفن</span> في تقديم الرعاية الصحية الشاملة للفرد والأسرة والمجتمع. فهو يعتمد على المعارف العلمية المستمدة من العلوم الطبية والاجتماعية، بينما يتجلى فيه الجانب الفني عبر المهارة في التواصل الإنساني والتعاطف والقدرة على فهم احتياجات المريض غير المنطوقة، بهدف تعزيز الصحة والوقاية من الأمراض.
+                        </p>
+</section>
+<!-- Ethics Section -->
+<section class="mb-12">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">gavel</span>
+<h2 class="text-2xl font-bold text-slate-900 dark:text-white">أخلاقيات المهنة</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="bg-primary/5 dark:bg-primary/10 p-6 rounded-xl border border-primary/20 flex gap-4">
+<div class="text-primary mt-1"><span class="material-symbols-outlined">lock</span></div>
+<div>
+<h3 class="font-bold text-slate-900 dark:text-white mb-1">السرية</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">حماية معلومات المريض وعدم إفشائها إلا للفريق الطبي المعالج.</p>
+</div>
+</div>
+<div class="bg-primary/5 dark:bg-primary/10 p-6 rounded-xl border border-primary/20 flex gap-4">
+<div class="text-primary mt-1"><span class="material-symbols-outlined">verified_user</span></div>
+<div>
+<h3 class="font-bold text-slate-900 dark:text-white mb-1">الأمانة</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">الصدق في توثيق الحالات الطبية وتنفيذ الإجراءات بدقة متناهية.</p>
+</div>
+</div>
+<div class="bg-primary/5 dark:bg-primary/10 p-6 rounded-xl border border-primary/20 flex gap-4">
+<div class="text-primary mt-1"><span class="material-symbols-outlined">balance</span></div>
+<div>
+<h3 class="font-bold text-slate-900 dark:text-white mb-1">العدالة</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">تقديم الرعاية المتساوية لجميع المرضى بغض النظر عن العرق أو الدين.</p>
+</div>
+</div>
+<div class="bg-primary/5 dark:bg-primary/10 p-6 rounded-xl border border-primary/20 flex gap-4">
+<div class="text-primary mt-1"><span class="material-symbols-outlined">accessibility_new</span></div>
+<div>
+<h3 class="font-bold text-slate-900 dark:text-white mb-1">احترام الاستقلالية</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">حق المريض في اتخاذ قراراته الصحية بعد الحصول على المعلومات الكافية.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Roles Section -->
+<section class="mb-12">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">assignment_ind</span>
+<h2 class="text-2xl font-bold text-slate-900 dark:text-white">أدوار ومهام الممرض</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="flex flex-col items-center text-center p-6 bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 group hover:border-primary transition-all">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">favorite</span>
+</div>
+<h3 class="font-bold mb-2">تقديم الرعاية</h3>
+<p class="text-xs text-slate-500">العناية الجسدية والنفسية المباشرة للمرضى.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 group hover:border-primary transition-all">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">school</span>
+</div>
+<h3 class="font-bold mb-2">التثقيف الصحي</h3>
+<p class="text-xs text-slate-500">تعليم المرضى طرق الوقاية وإدارة حالتهم الصحية.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 group hover:border-primary transition-all">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">hub</span>
+</div>
+<h3 class="font-bold mb-2">التنسيق</h3>
+<p class="text-xs text-slate-500">الربط بين الأطباء والفريق الطبي لضمان تكامل الرعاية.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 group hover:border-primary transition-all">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">record_voice_over</span>
+</div>
+<h3 class="font-bold mb-2">المناصرة</h3>
+<p class="text-xs text-slate-500">حماية حقوق المريض والتأكد من تلبية احتياجاته.</p>
+</div>
+</div>
+</section>
+<!-- Call to Action / Footer of Article -->
+<div class="bg-primary p-8 rounded-xl text-white flex flex-col md:flex-row items-center justify-between gap-6">
+<div>
+<h3 class="text-xl font-bold mb-2">هل أنت مستعد للاختبار؟</h3>
+<p class="text-white/80">اختبر معلوماتك في أساسيات التمريض الآن واحصل على شهادة اجتياز.</p>
+</div>
+<button class="bg-white text-primary px-8 py-3 rounded-lg font-bold hover:bg-slate-100 transition-colors shadow-lg">
+                            بدء الاختبار
+                        </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 py-10">
+<div class="max-w-[1440px] mx-auto px-6 md:px-20 grid grid-cols-1 md:grid-cols-3 gap-10">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined text-3xl">medical_services</span>
+<h2 class="text-xl font-bold">بوابة التمريض التعليمية</h2>
+</div>
+<p class="text-slate-500 text-sm leading-relaxed">
+                        نحن ملتزمون بتوفير أفضل الموارد التعليمية لطلاب التمريض في العالم العربي لرفع كفاءة الرعاية الصحية.
+                    </p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-2">
+<h4 class="font-bold mb-2">روابط سريعة</h4>
+<a class="text-sm text-slate-500 hover:text-primary transition-colors" href="contact.html">عن المنصة</a>
+<a class="text-sm text-slate-500 hover:text-primary transition-colors" href="#">فريقنا</a>
+<a class="text-sm text-slate-500 hover:text-primary transition-colors" href="#">المدونة</a>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="font-bold mb-2">المساعدة</h4>
+<a class="text-sm text-slate-500 hover:text-primary transition-colors" href="quiz.html">الأسئلة الشائعة</a>
+<a class="text-sm text-slate-500 hover:text-primary transition-colors" href="contact.html">الدعم الفني</a>
+<a class="text-sm text-slate-500 hover:text-primary transition-colors" href="contact.html">اتصل بنا</a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-bold">اشترك في النشرة البريدية</h4>
+<div class="flex gap-2">
+<input class="flex-1 rounded-lg border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800 text-sm focus:ring-primary focus:border-primary" placeholder="بريدك الإلكتروني" type="email"/>
+<button class="bg-primary text-white px-4 py-2 rounded-lg font-medium hover:opacity-90 transition-opacity">اشتراك</button>
+</div>
+</div>
+</div>
+<div class="text-center mt-10 pt-6 border-t border-slate-100 dark:border-slate-800 text-slate-400 text-xs">حقوق النشر © 2024 - منشئ الموقع: أسامة عبد الله الرفاعي - طالب في كلية الأفق للعلوم والتكنولوجيا - المستوى الرابع</div>
+</footer>
+</div>
+</div>
+</body></html>

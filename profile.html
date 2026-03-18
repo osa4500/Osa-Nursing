@@ -1,0 +1,281 @@
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;family=Noto+Sans+Arabic:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#005cb2",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#0f1923",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "Noto Sans Arabic", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Noto Sans Arabic', 'Lexend', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Header -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/10 bg-white dark:bg-background-dark px-6 md:px-20 py-4 sticky top-0 z-50">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-primary">
+<div class="size-8 bg-primary text-white rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined">description</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-tight tracking-tight">نرس-هاب</h2>
+</div>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 text-sm" href="profile.html">الملخصات</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors text-sm font-medium" href="profile.html">الجداول</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors text-sm font-medium" href="profile.html">المختصرات</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors text-sm font-medium" href="nursing-basics.html">نصائح</a>
+</div>
+</div>
+<div class="flex flex-1 justify-end gap-4">
+<label class="hidden sm:flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full bg-slate-100 dark:bg-slate-800">
+<div class="text-slate-500 flex items-center justify-center pr-3">
+<span class="material-symbols-outlined text-xl">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 border-none bg-transparent focus:ring-0 placeholder:text-slate-400 text-sm" placeholder="ابحث عن ملخص..." value=""/>
+</div>
+</label>
+<div class="flex gap-2">
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-primary text-white">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1 px-4 md:px-20 py-8">
+<div class="flex flex-col lg:flex-row gap-8">
+<!-- Sidebar -->
+<aside class="w-full lg:w-64 flex flex-col gap-6">
+<div class="bg-white dark:bg-slate-900 p-4 rounded-xl border border-primary/10 shadow-sm">
+<div class="flex items-center gap-3 mb-6">
+<div class="size-12 rounded-full border-2 border-primary/20 p-0.5">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-full" data-alt="User profile picture of a nurse" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAMgPU0bKK1yobX4Ecfsgwy4xwpweDvfnznXeZy2-FJw2hkPIRDtBNSbmfXd0LAy0N5BDi_W8kZ0Sfs9paIOHP09cgOoKqScIbx3iaqONerf_lHzqm_LLgtc1gwY710NU88ROlryqBYQM-O6fqeCM8-MseGNWvSRYNq-ptB7ictWP8yrlDuCBR5LbqSlUPQf-lxf1mUPkseQDMnU_CNmeZlw7xsiDI02fiKYHVRHto2ohY6jjw219vDoXR7LRr5GCyjm4tQfpiu0WP3");'></div>
+</div>
+<div class="flex flex-col">
+<h1 class="text-slate-900 dark:text-slate-100 text-sm font-bold">أحمد علي</h1>
+<p class="text-slate-500 text-xs">ممرض عناية مركزة</p>
+</div>
+</div>
+<nav class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" href="index.html">
+<span class="material-symbols-outlined text-primary">home</span>
+<span class="text-sm font-medium">الرئيسية</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-primary/10 text-primary transition-colors font-bold" href="profile.html">
+<span class="material-symbols-outlined">contract_edit</span>
+<span class="text-sm">الملخصات والمراجعة</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" href="quiz.html">
+<span class="material-symbols-outlined">quiz</span>
+<span class="text-sm font-medium">بنك الاختبارات</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" href="profile.html">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-sm font-medium">الإعدادات</span>
+</a>
+</nav>
+</div>
+<div class="bg-primary/5 dark:bg-primary/10 p-4 rounded-xl border border-primary/20">
+<h3 class="text-primary font-bold text-sm mb-2">تحديثات اليوم</h3>
+<p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">تمت إضافة ٥ ملخصات جديدة لقسم العناية المركزة اليوم.</p>
+</div>
+</aside>
+<!-- Content Area -->
+<div class="flex-1 flex flex-col gap-8">
+<!-- Quick Summary Cards -->
+<section>
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">bolt</span>
+                                ملخصات سريعة للمراجعة
+                            </h2>
+<button class="text-primary text-sm font-medium hover:underline">عرض الكل</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="h-32 w-full bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-5xl text-primary">ecg</span>
+</div>
+<div class="p-4">
+<h3 class="font-bold text-slate-800 dark:text-slate-200">تفسير تخطيط القلب (ECG)</h3>
+<p class="text-xs text-slate-500 mt-1">١٢ بطاقة مراجعة سريعة</p>
+<div class="mt-4 flex gap-2">
+<span class="bg-slate-100 dark:bg-slate-800 text-slate-600 text-[10px] px-2 py-0.5 rounded">عناية</span>
+<span class="bg-slate-100 dark:bg-slate-800 text-slate-600 text-[10px] px-2 py-0.5 rounded">طوارئ</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="h-32 w-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center text-blue-600">
+<span class="material-symbols-outlined text-5xl">pill</span>
+</div>
+<div class="p-4">
+<h3 class="font-bold text-slate-800 dark:text-slate-200">الأدوية الشائعة وجرعاتها</h3>
+<p class="text-xs text-slate-500 mt-1">٨ جداول مختصرة</p>
+<div class="mt-4 flex gap-2">
+<span class="bg-slate-100 dark:bg-slate-800 text-slate-600 text-[10px] px-2 py-0.5 rounded">صيدلة</span>
+<span class="bg-slate-100 dark:bg-slate-800 text-slate-600 text-[10px] px-2 py-0.5 rounded">أساسيات</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="h-32 w-full bg-green-100 dark:bg-green-900/30 flex items-center justify-center text-green-600">
+<span class="material-symbols-outlined text-5xl">vital_signs</span>
+</div>
+<div class="p-4">
+<h3 class="font-bold text-slate-800 dark:text-slate-200">العلامات الحيوية للأطفال</h3>
+<p class="text-xs text-slate-500 mt-1">ملخص شامل حسب العمر</p>
+<div class="mt-4 flex gap-2">
+<span class="bg-slate-100 dark:bg-slate-800 text-slate-600 text-[10px] px-2 py-0.5 rounded">أطفال</span>
+<span class="bg-slate-100 dark:bg-slate-800 text-slate-600 text-[10px] px-2 py-0.5 rounded">طوارئ</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Comparison Tables -->
+<section>
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">table_chart</span>
+                            جداول مقارنة بسيطة
+                        </h2>
+<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-sm text-right">
+<thead class="bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-b border-slate-200 dark:border-slate-800">
+<tr>
+<th class="px-6 py-4 font-bold">الحالة</th>
+<th class="px-6 py-4 font-bold">الأعراض الرئيسية</th>
+<th class="px-6 py-4 font-bold">الإجراء الفوري</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50">
+<td class="px-6 py-4 font-medium text-red-600">نقص السكر (Hypoglycemia)</td>
+<td class="px-6 py-4">رعشة، تعرق، تشوش ذهني</td>
+<td class="px-6 py-4">إعطاء ١٥ جم كربوهيدرات سريعة</td>
+</tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50">
+<td class="px-6 py-4 font-medium text-orange-600">ارتفاع السكر (Hyperglycemia)</td>
+<td class="px-6 py-4">عطش شديد، كثرة تبول، جفاف</td>
+<td class="px-6 py-4">تحليل البول للأستون، إعطاء سوائل</td>
+</tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50">
+<td class="px-6 py-4 font-medium text-blue-600">الصدمة التحسسية (Anaphylaxis)</td>
+<td class="px-6 py-4">ضيق تنفس، تورم، طفح جلدي</td>
+<td class="px-6 py-4">إيقاف المسبب فوراً، إبينفرين</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- Abbreviations & Tips -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+<!-- Abbreviations -->
+<section>
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">quick_reference</span>
+                                مختصرات طبية شائعة
+                            </h2>
+<div class="bg-white dark:bg-slate-900 rounded-xl p-4 border border-slate-200 dark:border-slate-800">
+<div class="grid grid-cols-1 gap-2">
+<div class="flex items-center justify-between p-3 rounded-lg bg-slate-50 dark:bg-slate-800">
+<span class="font-bold text-primary">NPO</span>
+<span class="text-slate-600 dark:text-slate-400">لا شيء بالفم (Nulla Per Os)</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-lg bg-slate-50 dark:bg-slate-800">
+<span class="font-bold text-primary">PRN</span>
+<span class="text-slate-600 dark:text-slate-400">عند اللزوم (Pro Re Nata)</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-lg bg-slate-50 dark:bg-slate-800">
+<span class="font-bold text-primary">STAT</span>
+<span class="text-slate-600 dark:text-slate-400">فوراً وبدون تأخير</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-lg bg-slate-50 dark:bg-slate-800">
+<span class="font-bold text-primary">IVPB</span>
+<span class="text-slate-600 dark:text-slate-400">محلول وريدي فرعي</span>
+</div>
+</div>
+<button class="w-full mt-4 py-2 border border-primary/30 text-primary rounded-lg text-sm hover:bg-primary/5 transition-colors">تحميل القائمة الكاملة</button>
+</div>
+</section>
+<!-- Nursing Tips -->
+<section>
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">tips_and_updates</span>
+                                نصائح للممرضين الجدد
+                            </h2>
+<div class="flex flex-col gap-3">
+<div class="bg-primary/5 dark:bg-primary/10 p-4 rounded-xl border-l-4 border-primary">
+<h4 class="font-bold text-slate-800 dark:text-slate-200 mb-1">ابدأ يومك بالتنظيم</h4>
+<p class="text-sm text-slate-600 dark:text-slate-400">قم بإعداد قائمة مهام (To-do list) لكل مريض فور استلام المناوبة.</p>
+</div>
+<div class="bg-green-50 dark:bg-green-900/10 p-4 rounded-xl border-l-4 border-green-500">
+<h4 class="font-bold text-slate-800 dark:text-slate-200 mb-1">لا تتردد في السؤال</h4>
+<p class="text-sm text-slate-600 dark:text-slate-400">في التمريض، السؤال يحمي المريض ويحمي رخصتك المهنية. لا تخمن أبداً.</p>
+</div>
+<div class="bg-orange-50 dark:bg-orange-900/10 p-4 rounded-xl border-l-4 border-orange-500">
+<h4 class="font-bold text-slate-800 dark:text-slate-200 mb-1">التوثيق الفوري</h4>
+<p class="text-sm text-slate-600 dark:text-slate-400">سجل كل ما تفعله فوراً، التوثيق المتأخر قد ينسيك تفاصيل حيوية.</p>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+</main>
+<!-- Mobile Bottom Nav -->
+<footer class="w-full py-6 px-4 md:px-20 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-background-dark text-center">
+<p class="text-xs md:text-sm text-slate-500 dark:text-slate-400">
+        حقوق النشر © 2024 - منشئ الموقع: أسامة عبد الله الرفاعي - طالب في كلية الأفق للعلوم والتكنولوجيا - المستوى الرابع
+    </p>
+</footer><div class="md:hidden fixed bottom-0 w-full bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 flex justify-around py-3 px-6 z-50">
+<button class="text-primary flex flex-col items-center gap-1">
+<span class="material-symbols-outlined">description</span>
+<span class="text-[10px]">الملخصات</span>
+</button>
+<button class="text-slate-400 flex flex-col items-center gap-1">
+<span class="material-symbols-outlined">quiz</span>
+<span class="text-[10px]">الاختبارات</span>
+</button>
+<button class="text-slate-400 flex flex-col items-center gap-1">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px]">الرئيسية</span>
+</button>
+<button class="text-slate-400 flex flex-col items-center gap-1">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px]">حسابي</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>

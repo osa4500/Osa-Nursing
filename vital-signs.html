@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;family=Noto+Sans+Arabic:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#005cb2",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#0f1923",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "Noto Sans Arabic", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Noto Sans Arabic', 'Lexend', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen flex-col">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md px-4 lg:px-40 py-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="text-primary">
+<span class="material-symbols-outlined text-4xl">medical_services</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight">منصة العلامات الحيوية</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="index.html">الرئيسية</a>
+<a class="text-sm font-medium text-primary border-b-2 border-primary pb-1" href="vital-signs.html">الدليل الصحي</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="profile.html">التقارير</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="contact.html">المساعدة</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-300">notifications</span>
+</button>
+<button class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-300">account_circle</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1 px-4 lg:px-40 py-8 max-w-[1440px] mx-auto w-full">
+<!-- Hero Section -->
+<div class="mb-12">
+<h1 class="text-4xl font-black mb-4 text-slate-900 dark:text-white">فهم العلامات الحيوية</h1>
+<p class="text-lg text-slate-600 dark:text-slate-400 max-w-3xl">تعتبر العلامات الحيوية مؤشرات أساسية لصحة الجسم العامة، حيث تعكس كفاءة الوظائف الحيوية الأساسية مثل القلب والرئتين والتمثيل الغذائي.</p>
+</div>
+<!-- Quick Tabs Navigation -->
+<div class="flex overflow-x-auto gap-2 mb-10 pb-2 no-scrollbar">
+<a class="flex-none flex items-center gap-2 px-6 py-3 bg-white dark:bg-slate-800 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700 hover:border-primary transition-all" href="#blood-pressure">
+<span class="material-symbols-outlined text-red-500">cardiology</span>
+<span class="font-bold">ضغط الدم</span>
+</a>
+<a class="flex-none flex items-center gap-2 px-6 py-3 bg-white dark:bg-slate-800 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700 hover:border-primary transition-all" href="#pulse">
+<span class="material-symbols-outlined text-orange-500">pulse_alert</span>
+<span class="font-bold">النبض</span>
+</a>
+<a class="flex-none flex items-center gap-2 px-6 py-3 bg-white dark:bg-slate-800 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700 hover:border-primary transition-all" href="#temp">
+<span class="material-symbols-outlined text-blue-500">device_thermostat</span>
+<span class="font-bold">الحرارة</span>
+</a>
+<a class="flex-none flex items-center gap-2 px-6 py-3 bg-white dark:bg-slate-800 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700 hover:border-primary transition-all" href="#resp">
+<span class="material-symbols-outlined text-teal-500">air</span>
+<span class="font-bold">التنفس</span>
+</a>
+</div>
+<!-- Section 1: Blood Pressure -->
+<section class="mb-20 scroll-mt-24" id="blood-pressure">
+<div class="flex flex-col lg:flex-row gap-8 items-start">
+<div class="flex-1">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-100 text-red-700 mb-4">
+<span class="material-symbols-outlined text-sm">favorite</span>
+<span class="text-xs font-bold uppercase tracking-wider">القلب والأوعية</span>
+</div>
+<h2 class="text-3xl font-bold mb-4">1. ضغط الدم (Blood Pressure)</h2>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
+                        يقيس ضغط الدم قوة دفع الدم ضد جدران الشرايين. يتم تسجيله برقمين: الضغط الانقباضي (عندما ينبض القلب) والضغط الانبساطي (عندما يرتاح القلب بين النبضات).
+                    </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+<div class="p-4 bg-primary/5 rounded-xl border border-primary/10">
+<h4 class="font-bold mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">straighten</span>
+                                طريقة القياس الصحيحة
+                            </h4>
+<ul class="text-sm space-y-2 text-slate-600 dark:text-slate-400">
+<li>• الجلوس بهدوء لمدة 5 دقائق قبل القياس.</li>
+<li>• وضع الذراع على مستوى القلب.</li>
+<li>• عدم التحدث أو تحريك الساقين أثناء القياس.</li>
+</ul>
+</div>
+<div class="p-4 bg-amber-50 dark:bg-amber-900/10 rounded-xl border border-amber-200 dark:border-amber-800/30">
+<h4 class="font-bold mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-amber-600">warning</span>
+                                عوامل مؤثرة
+                            </h4>
+<p class="text-sm text-slate-600 dark:text-slate-400">التوتر، ممارسة الرياضة مؤخراً، تناول الكافيين، التدخين، ووضعية الجسم.</p>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-1/3">
+<div class="overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 shadow-lg">
+<div class="bg-primary text-white px-4 py-3 font-bold text-center">المعدلات الطبيعية</div>
+<table class="w-full text-right text-sm">
+<thead class="bg-slate-50 dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800">
+<tr>
+<th class="px-4 py-3">الفئة العمرية</th>
+<th class="px-4 py-3">المعدل (ملم زئبق)</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tr><td class="px-4 py-3">الرضع (حتى سنة)</td><td class="px-4 py-3">75/50 إلى 100/70</td></tr>
+<tr><td class="px-4 py-3">الأطفال (1-12 سنة)</td><td class="px-4 py-3">80/55 إلى 120/80</td></tr>
+<tr class="bg-primary/5"><td class="px-4 py-3 font-bold">البالغين (18+ سنة)</td><td class="px-4 py-3 font-bold">120/80 أو أقل</td></tr>
+<tr><td class="px-4 py-3">كبار السن</td><td class="px-4 py-3">حوالي 140/90</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Pulse -->
+<section class="mb-20 scroll-mt-24" id="pulse">
+<div class="flex flex-col lg:flex-row-reverse gap-8 items-start">
+<div class="flex-1">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-100 text-orange-700 mb-4">
+<span class="material-symbols-outlined text-sm">monitor_heart</span>
+<span class="text-xs font-bold uppercase tracking-wider">معدل الضربات</span>
+</div>
+<h2 class="text-3xl font-bold mb-4">2. النبض (Pulse)</h2>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
+                        النبض هو قياس لعدد مرات خفقان القلب في الدقيقة. يوفر النبض معلومات عن نظم القلب وقوة تدفق الدم.
+                    </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+<div class="p-4 bg-primary/5 rounded-xl border border-primary/10">
+<h4 class="font-bold mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">touch_app</span>
+                                طريقة القياس
+                            </h4>
+<p class="text-sm text-slate-600 dark:text-slate-400">استخدام السبابة والوسطى للضغط برفق على الشريان الكعبري (عند المعصم) وعد النبضات لمدة 60 ثانية.</p>
+</div>
+<div class="p-4 bg-blue-50 dark:bg-blue-900/10 rounded-xl border border-blue-200 dark:border-blue-800/30">
+<h4 class="font-bold mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-blue-600">info</span>
+                                ملاحظة هامة
+                            </h4>
+<p class="text-sm text-slate-600 dark:text-slate-400">يكون النبض أبطأ عند الرياضيين وأسرع أثناء المرض أو الحمى.</p>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-1/3">
+<div class="overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 shadow-lg">
+<div class="bg-orange-500 text-white px-4 py-3 font-bold text-center">المعدلات الطبيعية</div>
+<table class="w-full text-right text-sm">
+<thead class="bg-slate-50 dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800">
+<tr>
+<th class="px-4 py-3">الفئة العمرية</th>
+<th class="px-4 py-3">نبضة/دقيقة</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tr><td class="px-4 py-3">حديثي الولادة</td><td class="px-4 py-3">100 - 160</td></tr>
+<tr><td class="px-4 py-3">الأطفال (1-10 سنوات)</td><td class="px-4 py-3">70 - 120</td></tr>
+<tr class="bg-orange-50 dark:bg-orange-900/10"><td class="px-4 py-3 font-bold">البالغين</td><td class="px-4 py-3 font-bold">60 - 100</td></tr>
+<tr><td class="px-4 py-3">الرياضيين</td><td class="px-4 py-3">40 - 60</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Temperature -->
+<section class="mb-20 scroll-mt-24" id="temp">
+<div class="flex flex-col lg:flex-row gap-8 items-start">
+<div class="flex-1">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-100 text-blue-700 mb-4">
+<span class="material-symbols-outlined text-sm">thermostat</span>
+<span class="text-xs font-bold uppercase tracking-wider">التوازن الحراري</span>
+</div>
+<h2 class="text-3xl font-bold mb-4">3. درجة الحرارة (Temperature)</h2>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
+                        تعبر درجة حرارة الجسم عن التوازن بين الحرارة التي ينتجها الجسم والحرارة التي يفقدها. تختلف الدرجة الطبيعية قليلاً بناءً على موقع القياس.
+                    </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+<div class="p-4 bg-primary/5 rounded-xl border border-primary/10">
+<h4 class="font-bold mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">location_on</span>
+                                مواقع القياس
+                            </h4>
+<p class="text-sm text-slate-600 dark:text-slate-400">عن طريق الفم، الإبط، الأذن، أو الجبهة (باستخدام الأشعة تحت الحمراء).</p>
+</div>
+<div class="p-4 bg-red-50 dark:bg-red-900/10 rounded-xl border border-red-200 dark:border-red-800/30">
+<h4 class="font-bold mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-red-600">emergency</span>
+                                متى تقلق؟
+                            </h4>
+<p class="text-sm text-slate-600 dark:text-slate-400">تعتبر الحرارة فوق 38 درجة مئوية حمى وتتطلب مراقبة أو استشارة طبية.</p>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-1/3">
+<div class="overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 shadow-lg">
+<div class="bg-blue-600 text-white px-4 py-3 font-bold text-center">المعدلات الطبيعية</div>
+<table class="w-full text-right text-sm">
+<thead class="bg-slate-50 dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800">
+<tr>
+<th class="px-4 py-3">الحالة</th>
+<th class="px-4 py-3">الدرجة م°</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tr class="bg-blue-50 dark:bg-blue-900/10"><td class="px-4 py-3 font-bold">المتوسط الطبيعي</td><td class="px-4 py-3 font-bold">36.5 - 37.2</td></tr>
+<tr><td class="px-4 py-3">حمى منخفضة</td><td class="px-4 py-3">37.3 - 38.0</td></tr>
+<tr><td class="px-4 py-3">حمى (Fever)</td><td class="px-4 py-3">فوق 38.0</td></tr>
+<tr><td class="px-4 py-3">انخفاض الحرارة</td><td class="px-4 py-3">تحت 35.0</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Respiration -->
+<section class="mb-20 scroll-mt-24" id="resp">
+<div class="flex flex-col lg:flex-row-reverse gap-8 items-start">
+<div class="flex-1">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-100 text-teal-700 mb-4">
+<span class="material-symbols-outlined text-sm">airwave</span>
+<span class="text-xs font-bold uppercase tracking-wider">الجهاز التنفسي</span>
+</div>
+<h2 class="text-3xl font-bold mb-4">4. معدل التنفس (Respiration Rate)</h2>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
+                        معدل التنفس هو عدد الأنفاس التي يأخذها الشخص في الدقيقة. يتم القياس عادةً عندما يكون الشخص في حالة راحة.
+                    </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+<div class="p-4 bg-primary/5 rounded-xl border border-primary/10">
+<h4 class="font-bold mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">visibility</span>
+                                كيف تلاحظ القياس؟
+                            </h4>
+<p class="text-sm text-slate-600 dark:text-slate-400">عد عدد مرات ارتفاع الصدر في دقيقة واحدة. يفضل عدم إخبار الشخص أنك تراقب تنفسه لتجنب التغيير اللاإرادي.</p>
+</div>
+<div class="p-4 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
+<h4 class="font-bold mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-600">fitness_center</span>
+                                عوامل مؤثرة
+                            </h4>
+<p class="text-sm text-slate-600 dark:text-slate-400">المجهود البدني، الارتفاعات العالية، أمراض الرئة، والتوتر العاطفي.</p>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-1/3">
+<div class="overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 shadow-lg">
+<div class="bg-teal-600 text-white px-4 py-3 font-bold text-center">المعدلات الطبيعية</div>
+<table class="w-full text-right text-sm">
+<thead class="bg-slate-50 dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800">
+<tr>
+<th class="px-4 py-3">الفئة العمرية</th>
+<th class="px-4 py-3">نفس/دقيقة</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tr><td class="px-4 py-3">الرضع</td><td class="px-4 py-3">30 - 60</td></tr>
+<tr><td class="px-4 py-3">الأطفال (1-12 سنة)</td><td class="px-4 py-3">18 - 30</td></tr>
+<tr class="bg-teal-50 dark:bg-teal-900/10"><td class="px-4 py-3 font-bold">البالغين</td><td class="px-4 py-3 font-bold">12 - 20</td></tr>
+<tr><td class="px-4 py-3">كبار السن</td><td class="px-4 py-3">15 - 25</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+<!-- Summary / Guidelines Card -->
+<div class="bg-primary/5 border border-primary/20 rounded-3xl p-8 mb-20">
+<h3 class="text-2xl font-bold mb-6 text-center">نصائح عامة عند قياس العلامات الحيوية</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="text-center">
+<div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-4">1</div>
+<h5 class="font-bold mb-2">الاستمرارية</h5>
+<p class="text-sm text-slate-600 dark:text-slate-400">يفضل القياس في نفس الوقت يومياً للحصول على نتائج قابلة للمقارنة.</p>
+</div>
+<div class="text-center">
+<div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-4">2</div>
+<h5 class="font-bold mb-2">التوثيق</h5>
+<p class="text-sm text-slate-600 dark:text-slate-400">سجل النتائج في دفتر خاص أو تطبيق صحي لمشاركتها مع طبيبك.</p>
+</div>
+<div class="text-center">
+<div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-4">3</div>
+<h5 class="font-bold mb-2">الراحة</h5>
+<p class="text-sm text-slate-600 dark:text-slate-400">تأكد من أن المريض في حالة استرخاء تام قبل البدء بأي قياس.</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-white dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 py-12 px-4 lg:px-40">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-4">
+<div class="text-primary">
+<span class="material-symbols-outlined text-4xl">medical_services</span>
+</div>
+<div class="flex flex-col">
+<span class="font-bold text-lg">منصة العلامات الحيوية</span>
+<span class="text-xs text-slate-500">دليلك الصحي الشامل والموثوق</span>
+</div>
+</div>
+<div class="flex gap-6">
+<a class="text-slate-500 hover:text-primary" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-slate-500 hover:text-primary" href="#"><span class="material-symbols-outlined">print</span></a>
+<a class="text-slate-500 hover:text-primary" href="#"><span class="material-symbols-outlined">download</span></a>
+</div>
+<p class="text-xs text-slate-500">حقوق النشر © 2024 - منشئ الموقع: أسامة عبد الله الرفاعي - طالب في كلية الأفق للعلوم والتكنولوجيا - المستوى الرابع</p>
+</div>
+</footer>
+</div>
+</body></html>
